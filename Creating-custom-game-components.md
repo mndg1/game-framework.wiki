@@ -1,5 +1,5 @@
 #  Creating custom game components
-As pointed out in [02 - Game components](./02-game-components.md), a game component is any class that extends `GameComponent`.
+As pointed out in [Game components](https://github.com/mndg1/game-framework/wiki/Game-components), a game component is any class that extends `GameComponent`.
 To create your own game component you can simply create a class which meets this criterium.
 ```java
 public class ExampleComponent extends GameComponent {
