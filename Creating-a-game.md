@@ -1,4 +1,3 @@
-# Creating a game
 To start creating a custom game you must define a class which extends `Game`.
 ```java
 // The base class can be found in the 'me.kap.gfw.game' package
