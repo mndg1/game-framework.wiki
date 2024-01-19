@@ -1,4 +1,3 @@
-# Game components
 A game component is any class that extends the `GameComponent` class.
 Game components offer a way of adding logic to your game in a way that is decoupled from the game itself.
 
