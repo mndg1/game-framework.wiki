@@ -4,7 +4,7 @@ The `GameComponentManager` is a class that holds all of the game components that
 It is accessible via the `getComponentManager()` method defined in the `Game` class.
 
 ## Adding components
-components can be added to a `GameComponentManager` using its `addComponent()` method to add a single component, or its `addComponents()` method to add a collection or a variable amount of components.
+Components can be added to a `GameComponentManager` using its `addComponent()` method to add a single component, or its `addComponents()` method to add a collection or a variable amount of components.
 
 ```java
 // Adding a single component
@@ -20,6 +20,7 @@ game.getComponentManager().addComponents(components);
 game.getComponentManager().addComponents(
     new FooComponent(),
     new BarComponent()
+    // etc...
 );
 ```
 
@@ -29,7 +30,7 @@ This means that you can currently only have one component of its type registered
 ## Retrieving components
 As components are stored using their type as a key, retrieving is done based on the component's type.
 ```java
-var component = game.getComponentManager().getComponent<FooComponent>(FooComponent.class);
+var component = game.getComponentManager().getComponent(FooComponent.class);
 ```
-This method may thrown a `GameComponentNotAssignedException` runtime exception when a component of the requested type cannot be resolved.
+This method may throw a `GameComponentNotAssignedException` at runtime when a component of the requested type cannot be resolved.
 This may mean that the component was not registered when trying to retrieve the component.
