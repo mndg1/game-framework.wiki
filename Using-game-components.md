@@ -1,4 +1,3 @@
-# Using game components
 The `Game` class contains a `GameComponentManager`.
 The `GameComponentManager` is a class that holds all of the game components that are registered to the containing game.
 It is accessible via the `getComponentManager()` method defined in the `Game` class.
