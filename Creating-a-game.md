@@ -8,7 +8,7 @@ public class ExampleGame extends Game {
     
 }
 ```
-Once you have created your game class you may choose to override the `onStart()` and/or `onEnd()` method(s) to implement custom logic that should happen at the start of the given state.
+Once you have created your game class you may choose to override the `onStart()` and/or `onEnd()` method(s) to implement custom logic that should be executed at the start of the given state.
 ```java
 public class ExampleGame extends Game {
     
@@ -35,7 +35,7 @@ protected void onStart() {
     roleManager.assignAllRoles(playerManager.getAllPlayers());
 
     // Teleport all players to random locations in the arena.
-    Arena arena = getComponentManager().getComponent(ArenaComponent.class).getArena();    
+    var arena = getComponentManager().getComponent(ArenaComponent.class).getArena();    
     getPlayerManager().getAllPlayers().foreach(x -> LocationHelper.teleportToRandomLocation(x, arena.getAllLocations()))    
 }
 ```
@@ -48,12 +48,12 @@ This means it can be used to finalize the game.\
 @Override 
 protected void onEnd() {
     // Announce the winner.
-    GamePlayer topPlayer = getScoreManager().getTopPlayer();
-    String winnerAnnouncement = String.format("%s won the game!", topPlayer.getBukkitPlayer().getDisplayeName());
+    var topPlayer = getScoreManager().getTopPlayer();
+    var winnerAnnouncement = String.format("%s won the game!", topPlayer.getBukkitPlayer().getDisplayeName());
     getPlayerManager().getAllPlayers().foreach(x -> x.getBukkitPlayer().sendMessage(winnerAnnouncement));
 
     // Teleport players to lobby.
-    Arena arena = getComponentManager().getComponent(ArenaComponent.class).getArena();
+    var arena = getComponentManager().getComponent(ArenaComponent.class).getArena();
     ArenaLocation lobbyLocation = arena.getLocation("lobby");
     getPlayerManager().getAllPlayers().foreach(x -> x.getBukkitPlayer().teleport(lobbyLocation.bukkitLocation()));
 }
