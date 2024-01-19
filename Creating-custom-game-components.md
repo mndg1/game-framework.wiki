@@ -44,7 +44,7 @@ public class ExampleComponent extends GameComponent {
     }
 
     @Override
-    public void end() {
+    public void validateEnd() {
         var topPlayer = playerManager.getAllPlayers().stream()
             .max(Comparator.comparing(ExamplePlayer::getScore)).get();
 
