@@ -8,7 +8,7 @@ public class ExampleGame extends Game {
     
 }
 ```
-Once you have created your game class you may choose to override the `onStart()` and/or `onEnd()` method(s).
+Once you have created your game class you may choose to override the `onStart()` and/or `onEnd()` method(s) to implement custom logic that should happen at the start of the given state.
 ```java
 public class ExampleGame extends Game {
     
