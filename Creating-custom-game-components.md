@@ -1,6 +1,7 @@
 As pointed out in [Game components](https://github.com/mndg1/game-framework/wiki/Game-components), a game component is any class that extends `GameComponent`.
 To create your own game component you can simply create a class which meets this criterium.
 ```java
+import me.kap.gfw.game.GameComponent;
 
 public class ExampleComponent extends GameComponent {
 
@@ -9,8 +10,7 @@ public class ExampleComponent extends GameComponent {
 
 ## Hooking into the game's start and end methods
 The `GameComponent` class defines the methods `start()` and `end()`.
-When the `start()` or `end()` method of the associated game is called, the respective method of its registered components will also be called.
-You can choose to override the methods defined in the `GameComponent` class.
+When the `start()` or `end()` method of the associated game is called, the game will also attempt to call these methods for each of its registered components.
 This means that you can implement any logic that needs to be executed when the component enters the respective state.
 ```java
 public class ExampleComponent extends GameComponent {
@@ -55,7 +55,7 @@ public class ExampleComponent extends GameComponent {
 }
 ```
 The example above will prevent the game from ending if I do not have the highest score.
-Wherever we call the game's `end()` method we can now catch this exception and log the error messagage.
+Wherever the game's `end()` method is called, the exception can be caught and logged.
 ```java
 try {
     game.end();
