@@ -33,7 +33,7 @@ public class ExampleComponent extends GameComponent {
 ```
 
 ## Influencing whether the game can start or end
-If your component is not in the desired state when the game tries to enter the next state, you can throw a `GameStateChangeException` to interrupt the state change.\
+If your component is not in the desired state when the game tries to enter the next state, you can throw a `GameStateChangeException` from the `validateStart()` or `validateEnd()` methods to interrupt the state change.\
 *This is a hypothetical implementation for demo purposes*
 ```java
 public class ExampleComponent extends GameComponent {
