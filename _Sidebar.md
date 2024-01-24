@@ -1,9 +1,9 @@
 <details open>
 <summary>Game</summary>
   
-* [Creating a game](./Creating-a-game.md)
-* [Game Components](./Game-components.md)
-* [Using game components](./Using-game-components.md)
-* [Creating custom game components](./Creating-custom-game-components.md)
+* [Creating a game](https://github.com/mndg1/game-framework/wiki/Creating-a-game)
+* [Game Components](https://github.com/mndg1/game-framework/wiki/Game-components)
+* [Using game components](https://github.com/mndg1/game-framework/wiki/Using-game-components)
+* [Creating custom game components](https://github.com/mndg1/game-framework/wiki/Creating-custom-game-components)
 
 </details>
