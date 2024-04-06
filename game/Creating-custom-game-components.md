@@ -1,5 +1,4 @@
-As pointed out in [Game components](https://github.com/mndg1/game-framework/wiki/Game-components), a game component is any class that extends `GameComponent`.
-To create your own game component you can simply create a class which meets this criterium.
+A game componenct can be created by creating a class which `extends` `GameComponent`.
 ```java
 import me.kap.gfw.game.GameComponent;
 
@@ -29,38 +28,5 @@ public class ExampleComponent extends GameComponent {
     public void end() {
         logger.info("Entering end state!")
     }
-}
-```
-
-## Influencing whether the game can start or end
-If your component is not in the desired state when the game tries to enter the next state, you can throw a `GameStateChangeException` from the `validateStart()` or `validateEnd()` methods to interrupt the state change.\
-*This is a hypothetical implementation for demo purposes*
-```java
-public class ExampleComponent extends GameComponent {
-    private final PlayerManager<ExamplePlayer> playerManager;
-
-    public ExampleComponent(PlayerManager<ExamplePlayer> playerManager) {
-        this.playerManager = playerManager;
-    }
-
-    @Override
-    public void validateEnd() {
-        var topPlayer = playerManager.getAllPlayers().stream()
-            .max(Comparator.comparing(ExamplePlayer::getScore)).get();
-
-    	if (!topPlayer.getBukkitPlayer().getName().Equals("TheKap27")) {
-            throw new GameStateChangeException("Cannot end game because TheKap27 is losing");
-        }
-    }
-}
-```
-The example above will prevent the game from ending if I do not have the highest score.
-Wherever the game's `end()` method is called, the exception can be caught and logged.
-```java
-try {
-    game.end();
-}
-catch(GameStateChangeException stateChangeException) {
-    logger.logInfo(stateChangeException.getMessage());
 }
 ```

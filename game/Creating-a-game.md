@@ -24,7 +24,7 @@ public class ExampleGame extends Game {
 ```
 
 ## Using the onStart method
-`onStart()` is called when the game is starting.
+`onStart()` is called when the game is starting, at the end of the game's `start()` method.
 As such it is useful for setting up the initial game state as it should be when the game begins.\
 *The following example shows a hypothetical use case:*
 ```java
@@ -40,7 +40,7 @@ protected void onStart() {
 ```
 
 ## Using the onEnd method
-`onEnd()` is called when the game is ending.
+`onEnd()` is called when the game is ending, at the end of the game's `end()` method.
 This means it can be used to finalize the game.\
 *The following example shows a hypothetical use case:*
 ```java

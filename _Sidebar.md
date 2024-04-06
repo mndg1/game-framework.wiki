@@ -5,5 +5,6 @@
 * [Game Components](https://github.com/mndg1/game-framework/wiki/Game-components)
 * [Using game components](https://github.com/mndg1/game-framework/wiki/Using-game-components)
 * [Creating custom game components](https://github.com/mndg1/game-framework/wiki/Creating-custom-game-components)
+* [State-change-conditions](https://github.com/mndg1/game-framework/wiki/State-change-conditions)
 
 </details>
