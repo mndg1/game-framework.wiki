@@ -36,8 +36,8 @@ public class ExampleComponent extends GameComponent {
             () -> playerManager.getAllPlayers().size() > minimumPlayers,
             () -> {
                 var playerAmount = playerManager.getAllPlayers().size();
-                return String.format("Only %d players joined the game out of %d required to start."
-                    , playerAmount, minimumPlayers)
+                return String.format("Only %d players joined the game out of %d required to start.", 
+                    playerAmount, minimumPlayers)
             }
         );
     }
