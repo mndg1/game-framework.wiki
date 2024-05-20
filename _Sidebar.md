@@ -8,3 +8,11 @@
 * [State-change-conditions](https://github.com/mndg1/game-framework/wiki/State-change-conditions)
 
 </details>
+<details open>
+<summary>Arena</summary>
+
+* [What is an arena](https://github.com/mndg1/game-framework/wiki/What-is-an-arena)
+* [Adding an arena to your game](https://github.com/mndg1/game-framework/wiki/Adding-an-arena-to-your-game)
+* [Working with arenas](https://github.com/mndg1/game-framework/wiki/Working-with-arenas)
+
+</details>
