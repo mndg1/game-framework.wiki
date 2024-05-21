@@ -1,7 +1,7 @@
 # Getting a reference to the game's arena
 ```java
 // Getting a reference to the ArenaComponent from the game.
-var arenaComponent = game.getComponentManager().getComponent<ArenaComponent>(ArenaComponent.class);
+var arenaComponent = game.getComponentManager().getComponent(ArenaComponent.class);
 
 // The ArenaComponent has a method for retrieving its contained Arena.
 var arena = arenaComponent.getArena();
