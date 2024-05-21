@@ -16,3 +16,9 @@
 * [Working with arenas](https://github.com/mndg1/game-framework/wiki/Working-with-arenas)
 
 </details>
+<details open>
+<summary>Events</summary>
+
+* [Using the event timer](https://github.com/mndg1/game-framework/wiki/Using-the-event-timer)
+
+</details>
