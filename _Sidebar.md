@@ -22,3 +22,10 @@
 * [Using the event timer](https://github.com/mndg1/game-framework/wiki/Using-the-event-timer)
 
 </details>
+<details open>
+<summary>Players</summary>
+
+* [Creating player types for your game](https://github.com/mndg1/game-framework/wiki/Creating-player-types-for-your-game)
+* [Player management](https://github.com/mndg1/game-framework/wiki/Player-management)
+
+</details>
